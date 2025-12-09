@@ -40,7 +40,6 @@ const Sidebar = ({menu, onClick, USER_INFORM}) => {
                 </div>
 
                 <div className="footer-sidebar mb-4">
-                    <h5>Contact </h5>
                     <div className="pt-3 border-top border-secondary">
                         <div className="text-uppercase fw-semibold small mb-2">
                             Links
