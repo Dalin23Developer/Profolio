@@ -1,0 +1,362 @@
+/* ===== Basic Page Styling (Only for the sections you provided) ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #1e1e2f;
+  color: white;
+}
+
+.section {
+    width: 100%;
+    height: 70vh;
+    overflow: auto;
+    scrollbar-width: none;
+    background: #2a2f3b;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    border-left: 6px solid #7c3aed;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #a78bfa;
+  border-bottom: 4px solid #7c3aed;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+/* ===== HOME SECTION ONLY ===== */
+.home-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+}
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-image img {
+  width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+.hello-text {
+  font-size: 42px;
+  color: #c084fc;
+  font-weight: 800;
+}
+
+.user-title {
+  font-size: 56px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.university-text {
+  font-size: 20px;
+  color: #bef264;
+  margin-bottom: 20px;
+}
+
+.email-button {
+display: inline-block;
+padding: 12px 20px;
+background: #7c3aed;
+color: white;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+transition: 0.2s;
+}
+
+
+.email-button:hover {
+background: #5b21b6;
+}
+
+/* ===== ABOUT SECTION ONLY ===== */
+.about-text {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+/* ===== SKILLS SECTION ONLY ===== */
+.skills-container {
+    background-color: #111827;
+}
+
+.skill-card {
+    background-color: #1f2937;
+    border-top-width: 4px;
+}
+
+/* Border colors */
+.skill-blue {
+    border-top: 4px solid #3b82f6;
+}
+.skill-orange {
+    border-top: 4px solid #f97316;
+}
+.skill-red {
+    border-top: 4px solid #ef4444;
+}
+.skill-purple {
+    border-top: 4px solid #a855f7;
+}
+.skill-lime {
+    border-top: 4px solid #84cc16;
+}
+
+.skill-icon {
+    color: #fff;
+}
+
+.badge {
+    background-color: #374151 !important;
+    color: #e5e7eb !important;
+    border-radius: 50px;
+}
+
+/* ===== PROJECTS SECTION ONLY ===== */
+.project-card {
+    background-color: #1f2937; /* dark gray */
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.project-card:hover {
+    transform: scale(1.02);
+}
+
+.project-card.real {
+    border-top: 4px solid #84cc16; /* lime-400 */
+}
+
+.project-card.fake {
+    border-top: 4px solid #374151; /* gray-700 */
+}
+
+.project-card img {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    object-fit: cover;
+    width: 100%;
+    height: 200px;
+    transition: opacity 0.5s;
+}
+
+.project-card img:hover {
+    opacity: 0.8;
+}
+
+.project-badge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.project-badge.live {
+    background-color: #84cc16;
+    color: #111827;
+}
+
+.project-badge.showcase {
+    background-color: #6b7280;
+    color: #111827;
+}
+
+.project-tags span {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #84cc16;
+    background-color: rgba(132, 204, 22, 0.2);
+    padding: 0.15rem 0.5rem;
+    border-radius: 0.5rem;
+    margin-right: 0.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.project-footer a {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.project-footer a.disabled {
+    pointer-events: none;
+    color: #6b7280;
+}
+
+
+
+/* ===== CONTACT SECTION ONLY ===== */
+
+.contact-section {
+    background-color: #1f2937;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Header */
+.contact-header {
+    background: rgba(88, 28, 135, 0.5);
+    border-bottom: 4px solid #c084fc;
+    border-radius: 15px;
+}
+
+.contact-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.contact-subtitle {
+    font-size: 1.2rem;
+    color: #d1d5db;
+}
+
+.contact-footer {
+    border-top: 1px solid #374151;
+}
+
+.contact-name {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #a3e635;
+    margin-bottom: 5px;
+}
+
+.contact-role {
+    color: #9ca3af;
+}
+
+.contact-item {
+    background-color: #1f2937;
+    border: 0.2px solid #374151;
+    padding: 15px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.contact-item:hover {
+    transform: scale(1.02);
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(31, 41, 55, 0.5);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.icon-size {
+    width: 24px;
+    height: 24px;
+    color: white;
+}
+
+.contact-item:hover .contact-icon {
+    background: rgba(255,255,255,0.1);
+}
+
+.contact-label {
+    color: #9ca3af;
+    transition: color 0.3s ease;
+}
+
+.contact-value {
+    color: white;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.contact-item:hover .contact-label {
+    color: white;
+}
+
+.contact-item:hover .contact-value {
+    color: #facc15;
+}
+
+.contact-globe {
+    width: 20px;
+    height: 20px;
+    color: #6b7280;
+    opacity: 0;
+    transition: opacity 0.3s ease, color 0.3s ease;
+}
+
+.contact-item:hover .contact-globe {
+    opacity: 1;
+    color: #facc15;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ============================
+   ICON COLORS (STATIC)
+   ============================ */
+.contact-red .icon-size { color: #f87171; }
+.contact-lime .icon-size { color: #a3e635; }
+.contact-sky .icon-size { color: #38bdf8; }
+.contact-blue .icon-size { color: #3b82f6; }
+.contact-gray .icon-size { color: #d1d5db; }
+.contact-facebook .icon-size { color: #2563eb; }
+/* ============================
+   OPTIONAL HOVER BACKGROUNDS
+   ============================ */
+.contact-item.contact-red:hover { 
+  color: #f87171;
+  background: rgba(127, 29, 29, 0.4); 
+}
+.contact-item.contact-lime:hover { 
+  color: #a3e635;
+  background: rgba(54, 83, 20, 0.4); 
+}
+.contact-item.contact-sky:hover { 
+  color: #38bdf8;
+  background: rgba(12, 74, 110, 0.4); 
+}
+.contact-item.contact-blue:hover { 
+  color: #3b82f6;
+  background: rgba(30, 58, 138, 0.4); 
+}
+.contact-item.contact-gray:hover { 
+  color: #d1d5db;
+  background: rgba(75, 85, 99, 0.4);
+}
+.contact-item.contact-facebook:hover { background: rgba(30, 58, 138, 0.4); }
+
+/* Hover border colors */
+.contact-item.contact-red:hover { border-color: #f87171; }
+.contact-item.contact-lime:hover { border-color: #a3e635; }
+.contact-item.contact-sky:hover { border-color: #38bdf8; }
+.contact-item.contact-blue:hover { border-color: #3b82f6; }
+.contact-item.contact-gray:hover { border-color: #d1d5db; }
+.contact-item.contact-facebook:hover { border-color: #2563eb; }
